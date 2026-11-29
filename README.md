@@ -13,7 +13,7 @@ Read a poem one line at a time on your Mac’s idle screen. Each line glides int
 
 ## Install on macOS
 
-[Download the Mac screen saver](https://github.com/cmccomb/line-by-line/releases/download/v3.33/Line-by-Line-3.33-macOS.zip), unzip it, and open **Line by Line.saver**. Choose **Line by Line** in Screen Saver settings to start reading from 99 poems.
+[Download the Mac screen saver](https://github.com/cmccomb/line-by-line/releases/download/v0.1.0/Line-by-Line-0.1.0-macOS.zip), unzip it, and open **Line by Line.saver**. Choose **Line by Line** in Screen Saver settings to start reading from 99 poems.
 
 With Python 3.11+ and the Xcode command-line tools, you can install from source in one command.
 
@@ -21,4 +21,4 @@ With Python 3.11+ and the Xcode command-line tools, you can install from source 
 git clone https://github.com/cmccomb/line-by-line.git && make -C line-by-line install
 ```
 
-[Download the offline browser preview](https://github.com/cmccomb/line-by-line/releases/download/v3.33/Line-by-Line.html) · [Read your own poems](docs/collections.md#read-your-own-poem) · [Mac options](SAVER-README.md) · [Credits](THIRD_PARTY_NOTICES.md)
+[Download the offline browser preview](https://github.com/cmccomb/line-by-line/releases/download/v0.1.0/Line-by-Line.html) · [Read your own poems](docs/collections.md#read-your-own-poem) · [Mac options](SAVER-README.md) · [Credits](THIRD_PARTY_NOTICES.md)
