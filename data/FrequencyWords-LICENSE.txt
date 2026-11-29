@@ -1,0 +1,15 @@
+FrequencyWords English 50,000-word list (2018)
+
+Hermit Dave generated the frequency list from the OPUS OpenSubtitles2018
+corpus. Line by Line distributes a gzip-compressed copy of the list under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+The words, counts and ordering are preserved.
+
+Source list
+https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt
+Upstream data license
+https://github.com/hermitdave/FrequencyWords#license
+Corpus
+https://opus.nlpl.eu/OpenSubtitles2018.php
+License
+https://creativecommons.org/licenses/by-sa/4.0/

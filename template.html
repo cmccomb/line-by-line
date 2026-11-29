@@ -1,0 +1,159 @@
+<section id="poetry-figure" aria-label="Line by Line poetry screen saver">
+  <div class="figure-controls">
+    <label class="form-label">Poem <select class="form-select" aria-label="Poem"></select></label>
+    <button class="btn" type="button" data-action="back">Previous</button>
+    <button class="btn btn-primary" type="button" data-action="play">Play rotation</button>
+    <button class="btn" type="button" data-action="next">Next</button>
+  </div>
+  <div class="figure-stage">
+    <div class="figure-main">
+      <svg class="figure-leader" aria-hidden="true" hidden><path></path></svg>
+      <div class="figure-context" aria-hidden="true"></div>
+      <div class="figure-line">
+        <div class="figure-source" hidden>
+          <p class="figure-original"><span class="figure-original-run" dir="auto"></span></p>
+          <div class="figure-morae" hidden>
+            <span class="figure-mora-run"></span>
+            <small></small>
+          </div>
+          <div class="figure-source-notes"></div>
+        </div>
+        <blockquote></blockquote>
+        <div class="figure-english-notes">
+          <div class="figure-callout" hidden></div>
+          <div class="figure-data-credit" hidden></div>
+        </div>
+        <span class="sr-only figure-reading"></span>
+      </div>
+    </div>
+    <div class="figure-turn" aria-hidden="true" hidden></div>
+    <header class="figure-title">
+      <h2></h2>
+      <p class="figure-author"></p>
+      <p class="figure-translation-note" hidden></p>
+    </header>
+  </div>
+  <span class="sr-only figure-live" aria-live="polite"></span>
+  <!-- data -->
+</section>
+
+<style>
+  #poetry-figure { --paper: #000; --ink: #fff; --mono: Menlo, Consolas, 'Liberation Mono', monospace; }
+  #poetry-figure *, #poetry-figure *::before, #poetry-figure *::after { box-sizing: border-box; }
+  #poetry-figure [hidden] { display: none !important; }
+  #poetry-figure .figure-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; margin-bottom: 12px; }
+  #poetry-figure .figure-controls label { margin: 0; min-width: 150px; }
+  #poetry-figure .figure-stage { --verse-gutter: max(16px, 7cqw); position: relative; overflow: clip; color: var(--ink); background: var(--paper); font-family: var(--mono); container-type: inline-size; }
+  #poetry-figure .figure-main { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; min-height: 53cqw; padding: max(54px, 6.5cqw) var(--verse-gutter) max(30px, 4.5cqw); }
+  #poetry-figure .figure-title { position: absolute; z-index: 3; isolation: isolate; top: max(14px, 3.1cqw); right: max(16px, 4.4cqw); max-width: min(64%, 42cqw); text-align: right; pointer-events: none; }
+  #poetry-figure .figure-title::before {
+    content: ''; position: absolute; z-index: -1; inset: -1em -1.2em -2.1em -3.2em;
+    background: var(--paper); mask-image: linear-gradient(90deg, transparent, #000 13%), linear-gradient(#000 60%, transparent); mask-composite: intersect;
+  }
+  #poetry-figure .figure-title h2 { margin: 0 0 .3em; font-size: max(14px, 1.56cqw); font-weight: 600; line-height: 1.18; text-wrap: balance; overflow-wrap: anywhere; }
+  #poetry-figure .figure-author { margin: 0; font-size: max(11px, 1.04cqw); line-height: 1.45; }
+  #poetry-figure .figure-translation-note { margin: .45em 0 0; max-width: 37ch; margin-inline-start: auto; font-size: max(9px, .75cqw); line-height: 1.38; font-style: italic; }
+  #poetry-figure .figure-turn { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+  #poetry-figure .figure-turn .figure-turn-actor { position: absolute; inset: 0 auto auto 0; margin: 0; opacity: 1; }
+  #poetry-figure .figure-line { position: relative; top: calc(var(--edge-bias, 0) * min(3.8cqw, 96px)); min-width: 0; }
+  #poetry-figure .figure-context { position: absolute; inset: 0 var(--verse-gutter); pointer-events: none; }
+  #poetry-figure .figure-shadow { position: absolute; inset: var(--context-y) 0 auto; margin: 0; color: var(--ink); font: 400 var(--quote-size, 5.3cqw)/1.2 var(--mono); letter-spacing: -.055em; opacity: var(--context-opacity, .46); white-space: nowrap; }
+  #poetry-figure blockquote { margin: 0; font: 400 var(--quote-size, 5.3cqw)/1.52 var(--mono); letter-spacing: -.055em; white-space: nowrap; }
+  #poetry-figure .figure-source { margin-bottom: max(30px, 3.6cqw); }
+  #poetry-figure .figure-source.is-annotation { margin-bottom: max(26px, 3cqw); transform: translateY(var(--source-offset, 0px)); opacity: var(--source-opacity, 1); }
+  #poetry-figure .figure-original { margin: 0; font: 400 var(--quote-size, 5.3cqw)/1.3 var(--mono); overflow-wrap: anywhere; }
+  #poetry-figure .figure-source.is-annotation .figure-original { font-size: max(15px, 1.62cqw); }
+  #poetry-figure .figure-source.is-translation { position: relative; margin-bottom: max(30px, 3.1cqw); }
+  #poetry-figure .figure-source.is-translation::before {
+    content: ''; position: absolute; top: .35em; bottom: -.7em; left: -.65em; width: .4em;
+    border-left: 1px solid; border-bottom: 1px solid; pointer-events: none; opacity: var(--translation-stem, 1);
+    clip-path: inset(calc(var(--translation-trim, 0) * 100%) 0 0 0);
+  }
+  #poetry-figure .figure-source.is-translation .figure-original-run {
+    display: block; min-inline-size: 0; inline-size: fit-content;
+    transform: translateX(calc(-100% * var(--translation-fold, 0)));
+  }
+  #poetry-figure .figure-source.is-translation .figure-original {
+    font-size: max(10px, min(max(15px, 1.62cqw), calc(var(--quote-size) * .63)));
+    overflow-wrap: normal; overflow: hidden;
+  }
+  #poetry-figure blockquote:lang(ja), #poetry-figure .figure-shadow:lang(ja) {
+    font-family: 'Hiragino Sans', 'Noto Sans Mono CJK JP', var(--mono); letter-spacing: .08em;
+  }
+  #poetry-figure blockquote:lang(ja) .figure-marks {
+    font-size: max(13px, .42em); letter-spacing: .12em;
+  }
+  #poetry-figure .figure-original:lang(ja) { font-family: 'Hiragino Sans', 'Noto Sans Mono CJK JP', var(--mono); }
+  #poetry-figure .figure-original-run { display: inline-flex; flex-wrap: wrap; justify-content: space-between; column-gap: .18em; min-inline-size: min(100%, var(--reading-span, 0px)); max-inline-size: 100%; vertical-align: top; }
+  #poetry-figure .figure-original-run > span { min-inline-size: 0; }
+  #poetry-figure .figure-original-run.is-haiku { min-inline-size: 0; justify-content: flex-start; column-gap: var(--haiku-gap, 0px); }
+  #poetry-figure .figure-source-notes .figure-callout { padding-top: max(8px, .65cqw); }
+  #poetry-figure .figure-word { display: inline-block; position: relative; max-width: 100%; }
+  #poetry-figure .figure-word[data-pos] {
+    --pos-size: max(5px, min(1.05cqw, .32em));
+    --pos-band: max(18px, 1.8cqw);
+    padding-bottom: var(--pos-band);
+    min-width: calc(var(--pos-size) * var(--pos-chars) * .62);
+    text-align: center;
+  }
+  #poetry-figure .figure-word[data-pos]::after {
+    content: attr(data-pos); position: absolute; left: 50%; bottom: 0;
+    transform: translate(-50%, calc(var(--pack-pos, 0px) - var(--unpack-shift, 0px))); padding-bottom: .16em;
+    clip-path: inset(max(0px, calc(var(--unpack-shift, 0px) - .35em)) 0 0);
+    opacity: calc(var(--annotation-opacity, 1) * var(--pos-reveal, 1)); color: var(--ink);
+    font: 400 var(--pos-size)/1.12 var(--mono); letter-spacing: 0; width: max-content; white-space: nowrap;
+  }
+  #poetry-figure .figure-word > .figure-segment { position: relative; }
+  #poetry-figure .figure-unsegmented { position: relative; }
+  #poetry-figure .figure-marks {
+    position: absolute; left: 50%; bottom: 100%; display: flex;
+    transform: translate(-50%, calc(var(--pack-stress, 0px) + .46em)) scaleX(1.16);
+    color: var(--ink); opacity: var(--annotation-opacity, 1); pointer-events: none;
+    font: 400 max(16px, .60em)/1.12 var(--mono); letter-spacing: .10em; white-space: pre;
+  }
+  #poetry-figure .figure-mark {
+    display: block; opacity: var(--beat-reveal, 1); transform: translateY(var(--unpack-shift, 0px));
+    clip-path: inset(0 0 max(0px, calc(var(--unpack-shift, 0px) - .30em)) 0);
+  }
+  #poetry-figure .figure-mark::before { content: attr(data-sign); }
+  #poetry-figure .figure-written-accent > .figure-marks { bottom: calc(100% + .2em); }
+  #poetry-figure .figure-phrase { position: relative; display: inline-block; max-width: 100%; }
+  #poetry-figure .figure-phrase::before { content: ''; position: absolute; inset: auto .06em 100%; height: .10em; border: 1px solid; border-bottom: 0; pointer-events: none; opacity: var(--annotation-opacity, 1); transform: translateY(var(--pack-stress, 0px)); }
+  #poetry-figure .figure-phrase .figure-marks { bottom: calc(100% + .32em); }
+  #poetry-figure .figure-leader { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+  #poetry-figure .figure-leader path { fill: none; stroke: currentColor; stroke-width: 1; }
+  #poetry-figure .figure-morae { display: flex; flex-wrap: wrap; gap: .35em 1.15em; align-items: baseline; margin-top: max(8px, .85cqw); font-size: max(11px, 1.04cqw); }
+  #poetry-figure .figure-mora-run { display: flex; flex: none; flex-wrap: wrap; justify-content: space-between; gap: .28em .55em; inline-size: min(100%, var(--source-span, 0px)); }
+  #poetry-figure .figure-mora-run > span { border-top: 1px solid; padding-top: .18em; }
+  #poetry-figure .figure-mora-group { display: inline-flex; gap: .32em; white-space: nowrap; }
+  #poetry-figure .figure-mora-run.is-aligned { position: relative; display: block; min-block-size: 1.5em; }
+  #poetry-figure .figure-mora-run.is-aligned .figure-mora-group { position: absolute; left: var(--mora-center); transform: translateX(-50%); }
+  #poetry-figure .figure-morae small { font-size: max(11px, .79cqw); }
+  #poetry-figure .figure-callout { position: relative; padding-top: max(12px, 1.25cqw); font-size: max(12px, 1.19cqw); line-height: 1.45; }
+  #poetry-figure .figure-callout > span { position: relative; display: block; padding-inline-start: .6em; left: var(--pin, 0px); width: max-content; max-width: min(var(--available, 100%), 37cqw); transform: translateX(var(--roll-align, 0%)); }
+  #poetry-figure .figure-callout.right > span { --roll-align: -100%; text-align: right; padding-inline: 0 .6em; }
+  #poetry-figure .figure-note-window { display: block; overflow: hidden; }
+  #poetry-figure .figure-note-content { display: block; transform: translateX(calc(-100% * var(--note-fold, 0))); }
+  #poetry-figure .figure-callout.right .figure-note-content { transform: translateX(calc(100% * var(--note-fold, 0))); }
+  #poetry-figure .figure-callout .figure-sense { display: block; margin-top: .28em; }
+  #poetry-figure .figure-callout.is-context > span { left: 0; max-width: min(100%, 49cqw); border-left: 1px solid transparent; }
+  #poetry-figure .figure-callout.is-context > span::before {
+    content: ''; position: absolute; left: -1px; top: 0; bottom: 0; border-left: 1px solid;
+    transform: scaleY(var(--context-stem, 1)); transform-origin: top;
+  }
+  #poetry-figure .figure-data-credit { font-size: max(11px, .86cqw); margin-top: .8cqw; }
+  #poetry-figure .figure-data-credit.is-dictionary-credit { visibility: hidden; }
+  #poetry-figure .figure-data-credit a { color: inherit; text-underline-offset: .24em; }
+  @media (max-width: 590px) {
+    #poetry-figure .figure-stage { min-height: min(72svh, 480px); }
+    #poetry-figure .figure-main { min-height: inherit; padding-top: 92px; }
+    #poetry-figure .figure-title { max-width: 64%; }
+    #poetry-figure .figure-callout > span { max-width: min(var(--available, 100%), 200px); }
+    #poetry-figure .figure-callout.is-context > span { max-width: 100%; }
+  }
+  body.figure-capture { margin: 0; background: #000; }
+  body.figure-capture #poetry-figure .figure-controls, body.figure-capture #poetry-figure .figure-live { display: none; }
+  body.figure-capture #poetry-figure .figure-stage { min-height: 100vh; }
+  body.figure-capture #poetry-figure .figure-main { min-height: inherit; }
+</style>
+<!-- script -->

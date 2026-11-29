@@ -1,0 +1,785 @@
+[
+  {
+    "id": "frost",
+    "title": "Dust of Snow",
+    "author": "Robert Frost",
+    "edition": "1923",
+    "accent": "#ffd294",
+    "breaks": [
+      4
+    ],
+    "mode": "stress",
+    "context": "The poem appeared in New Hampshire, the collection that earned Frost his first Pulitzer Prize in 1924.",
+    "context_name": "Wikipedia · New Hampshire",
+    "context_url": "https://en.wikipedia.org/wiki/New_Hampshire_(poetry_collection)",
+    "lines": [
+      {
+        "text": "The way a crow",
+        "sounds": [
+          "the",
+          "way",
+          "a",
+          "crow"
+        ],
+        "beats": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rhyme": "A",
+        "pos": [
+          "DET",
+          "NOUN",
+          "DET",
+          "NOUN"
+        ],
+        "word_groups": [
+          {
+            "text": "The",
+            "count": 1
+          },
+          {
+            "text": "way",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "crow",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "text": "Shook down on me",
+        "sounds": [
+          "shook",
+          "down",
+          "on",
+          "me"
+        ],
+        "beats": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rhyme": "B",
+        "pos": [
+          "VERB",
+          "ADV",
+          "ADP",
+          "PRON"
+        ],
+        "word": "Shook",
+        "focus": "Shook",
+        "definition": "Jolted so that something came loose.",
+        "word_groups": [
+          {
+            "text": "Shook",
+            "count": 1
+          },
+          {
+            "text": "down",
+            "count": 1
+          },
+          {
+            "text": "on",
+            "count": 1
+          },
+          {
+            "text": "me",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      },
+      {
+        "text": "The dust of snow",
+        "word": "dust",
+        "definition": "Fine loose particles.",
+        "focus": "dust",
+        "sounds": [
+          "the",
+          "dust",
+          "of",
+          "snow"
+        ],
+        "beats": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rhyme": "A",
+        "pos": [
+          "DET",
+          "NOUN",
+          "ADP",
+          "NOUN"
+        ],
+        "alternate_definition": "A light coating.",
+        "word_groups": [
+          {
+            "text": "The",
+            "count": 1
+          },
+          {
+            "text": "dust",
+            "count": 1
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "snow",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      },
+      {
+        "text": "From a hemlock tree",
+        "word": "hemlock",
+        "definition": "An evergreen conifer with short, flat needles.",
+        "focus": "hemlock",
+        "sounds": [
+          "from",
+          "a",
+          "hem",
+          "lock",
+          "tree"
+        ],
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "rhyme": "B",
+        "pos": [
+          "ADP",
+          "DET",
+          "NOUN",
+          "NOUN"
+        ],
+        "word_groups": [
+          {
+            "text": "From",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "hemlock",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          },
+          {
+            "text": "tree",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      },
+      {
+        "text": "Has given my heart",
+        "sounds": [
+          "has",
+          "giv",
+          "en",
+          "my",
+          "heart"
+        ],
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "rhyme": "C",
+        "word": "heart",
+        "focus": "heart",
+        "definition": "The seat of feeling.",
+        "alternate_definition": "The center or core.",
+        "pos": [
+          "AUX",
+          "VERB",
+          "DET",
+          "NOUN"
+        ],
+        "word_groups": [
+          {
+            "text": "Has",
+            "count": 1
+          },
+          {
+            "text": "given",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "my",
+            "count": 1
+          },
+          {
+            "text": "heart",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      },
+      {
+        "text": "A change of mood",
+        "sounds": [
+          "a",
+          "change",
+          "of",
+          "mood"
+        ],
+        "beats": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rhyme": "D",
+        "pos": [
+          "DET",
+          "NOUN",
+          "ADP",
+          "NOUN"
+        ],
+        "word": "change",
+        "focus": "change",
+        "definition": "A shift in the speaker’s state of mind.",
+        "word_groups": [
+          {
+            "text": "A",
+            "count": 1
+          },
+          {
+            "text": "change",
+            "count": 1
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "mood",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      },
+      {
+        "text": "And saved some part",
+        "sounds": [
+          "and",
+          "saved",
+          "some",
+          "part"
+        ],
+        "beats": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "rhyme": "C",
+        "word": "saved",
+        "focus": "saved",
+        "definition": "Rescued from loss.",
+        "alternate_definition": "Set aside for later.",
+        "pos": [
+          "CCONJ",
+          "VERB",
+          "DET",
+          "NOUN"
+        ],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "saved",
+            "count": 1
+          },
+          {
+            "text": "some",
+            "count": 1
+          },
+          {
+            "text": "part",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      },
+      {
+        "text": "Of a day I had rued.",
+        "word": "rued",
+        "definition": "Regretted or felt sorrow over.",
+        "focus": "rued",
+        "sounds": [
+          "of",
+          "a",
+          "day",
+          "I",
+          "had",
+          "rued"
+        ],
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "rhyme": "D",
+        "pos": [
+          "ADP",
+          "DET",
+          "NOUN",
+          "PRON",
+          "AUX",
+          "VERB"
+        ],
+        "word_groups": [
+          {
+            "text": "Of",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "day",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "had",
+            "count": 1
+          },
+          {
+            "text": "rued",
+            "count": 1
+          }
+        ],
+        "other_callout": null
+      }
+    ],
+    "text_source_url": "https://www.poetryfoundation.org/poems/44262/dust-of-snow"
+  },
+  {
+    "id": "basho",
+    "title": "An ancient pond!",
+    "author": "Matsuo Bashō",
+    "accent": "#bfe49f",
+    "breaks": [],
+    "mode": "morae",
+    "context": "In traditional Japanese haiku, the 5–7–5 count uses on, units of sound often called morae in English.",
+    "context_name": "Wikipedia · Haiku",
+    "context_url": "https://en.wikipedia.org/wiki/Haiku",
+    "groups": [
+      [
+        "fu",
+        "ru",
+        "i",
+        "ke",
+        "ya"
+      ],
+      [
+        "ka",
+        "wa",
+        "zu",
+        "to",
+        "bi",
+        "ko",
+        "mu"
+      ],
+      [
+        "mi",
+        "zu",
+        "no",
+        "o",
+        "to"
+      ]
+    ],
+    "lines": [
+      {
+        "text": "古池や",
+        "word": "ya",
+        "definition": "A Japanese cutting word that sets the first image apart. Aston uses an exclamation mark here.",
+        "group": 0,
+        "pos": [
+          "NOUN",
+          "PART"
+        ],
+        "definition_source": "Takase Studios · Bashō philology",
+        "definition_url": "https://takase.com/library/philology/furu-ike-ya-kawazu-tobikomu-mizu-no-oto",
+        "morae_by_character": [
+          2,
+          2,
+          1
+        ],
+        "sounds": [],
+        "beats": [],
+        "rhythm_label": "5 Japanese morae",
+        "translation": "An ancient pond!",
+        "translation_reading": {
+          "beats": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "pos": [
+            "DET",
+            "ADJ",
+            "NOUN"
+          ],
+          "sounds": [],
+          "word_groups": [
+            {
+              "text": "An",
+              "count": 1
+            },
+            {
+              "text": "ancient",
+              "count": 2,
+              "nuclei": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  4,
+                  5
+                ]
+              ]
+            },
+            {
+              "text": "pond",
+              "count": 1
+            }
+          ]
+        },
+        "analysis": [
+          {
+            "start": 0,
+            "end": 2,
+            "pos": "NOUN",
+            "marks": [
+              {
+                "start": 0,
+                "end": 1,
+                "sign": "··"
+              },
+              {
+                "start": 1,
+                "end": 2,
+                "sign": "··"
+              }
+            ]
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "pos": "PART",
+            "marks": [
+              {
+                "start": 2,
+                "end": 3,
+                "sign": "·"
+              }
+            ]
+          }
+        ],
+        "focus": "や"
+      },
+      {
+        "text": "蛙飛びこむ",
+        "group": 1,
+        "pos": [
+          "NOUN",
+          "VERB"
+        ],
+        "morae_by_character": [
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "word": "蛙",
+        "definition": "Kawazu, a classical poetic word for frog.",
+        "definition_source": "Takase Studios · Bashō philology",
+        "definition_url": "https://takase.com/library/philology/furu-ike-ya-kawazu-tobikomu-mizu-no-oto",
+        "sounds": [],
+        "beats": [],
+        "rhythm_label": "7 Japanese morae",
+        "translation": "Of the frog as it plunges in.",
+        "translation_reading": {
+          "beats": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pos": [
+            "ADP",
+            "DET",
+            "NOUN",
+            "SCONJ",
+            "PRON",
+            "VERB",
+            "ADV"
+          ],
+          "sounds": [],
+          "word_groups": [
+            {
+              "text": "Of",
+              "count": 1
+            },
+            {
+              "text": "the",
+              "count": 1
+            },
+            {
+              "text": "frog",
+              "count": 1
+            },
+            {
+              "text": "as",
+              "count": 1
+            },
+            {
+              "text": "it",
+              "count": 1
+            },
+            {
+              "text": "plunges",
+              "count": 2,
+              "nuclei": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  5,
+                  6
+                ]
+              ]
+            },
+            {
+              "text": "in",
+              "count": 1
+            }
+          ]
+        },
+        "analysis": [
+          {
+            "start": 0,
+            "end": 1,
+            "pos": "NOUN",
+            "marks": [
+              {
+                "start": 0,
+                "end": 1,
+                "sign": "···"
+              }
+            ]
+          },
+          {
+            "start": 1,
+            "end": 5,
+            "pos": "VERB",
+            "marks": [
+              {
+                "start": 1,
+                "end": 2,
+                "sign": "·"
+              },
+              {
+                "start": 2,
+                "end": 3,
+                "sign": "·"
+              },
+              {
+                "start": 3,
+                "end": 4,
+                "sign": "·"
+              },
+              {
+                "start": 4,
+                "end": 5,
+                "sign": "·"
+              }
+            ]
+          }
+        ],
+        "focus": "蛙"
+      },
+      {
+        "text": "水の音",
+        "group": 2,
+        "pos": [
+          "NOUN",
+          "PART",
+          "NOUN"
+        ],
+        "morae_by_character": [
+          2,
+          1,
+          2
+        ],
+        "sounds": [],
+        "beats": [],
+        "rhythm_label": "5 Japanese morae",
+        "translation": "With a sound from the water",
+        "translation_reading": {
+          "beats": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pos": [
+            "ADP",
+            "DET",
+            "NOUN",
+            "ADP",
+            "DET",
+            "NOUN"
+          ],
+          "sounds": [],
+          "word_groups": [
+            {
+              "text": "With",
+              "count": 1
+            },
+            {
+              "text": "a",
+              "count": 1
+            },
+            {
+              "text": "sound",
+              "count": 1
+            },
+            {
+              "text": "from",
+              "count": 1
+            },
+            {
+              "text": "the",
+              "count": 1
+            },
+            {
+              "text": "water",
+              "count": 2,
+              "nuclei": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        "analysis": [
+          {
+            "start": 0,
+            "end": 1,
+            "pos": "NOUN",
+            "marks": [
+              {
+                "start": 0,
+                "end": 1,
+                "sign": "··"
+              }
+            ]
+          },
+          {
+            "start": 1,
+            "end": 2,
+            "pos": "PART",
+            "marks": [
+              {
+                "start": 1,
+                "end": 2,
+                "sign": "·"
+              }
+            ]
+          },
+          {
+            "start": 2,
+            "end": 3,
+            "pos": "NOUN",
+            "marks": [
+              {
+                "start": 2,
+                "end": 3,
+                "sign": "··"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text_source_url": "https://poets.org/poem/ancient-pond",
+    "group_labels": [
+      "Pond",
+      "Frog",
+      "Sound"
+    ],
+    "translation_note": "William George Aston, 1899. The English annotations follow the Japanese line order.",
+    "original_language": "ja",
+    "original_source_url": "https://content.ucpress.edu/catalogs/univ_california_press_f24.pdf"
+  }
+]

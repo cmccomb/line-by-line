@@ -1,0 +1,2725 @@
+[
+  {
+    "id": "fannie-stearns-davis-moon-folly",
+    "title": "Moon Folly",
+    "author": "Fannie Stearns Davis",
+    "mode": "stress",
+    "breaks": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32
+    ],
+    "lines": [
+      {
+        "text": "I will go up the mountain after the Moon:",
+        "beats": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "go",
+            "count": 1
+          },
+          {
+            "text": "up",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "mountain",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "after",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "A",
+        "pos": [
+          "PRON",
+          "AUX",
+          "VERB",
+          "PART",
+          "DET",
+          "NOUN",
+          "ADP",
+          "DET",
+          "PROPN"
+        ],
+        "word": "mountain",
+        "focus": "mountain",
+        "definition": "a land mass that projects well above its surroundings; higher than a hill",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "She is caught in a dead fir-tree.",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "She",
+            "count": 1
+          },
+          {
+            "text": "is",
+            "count": 1
+          },
+          {
+            "text": "caught",
+            "count": 1
+          },
+          {
+            "text": "in",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "dead",
+            "count": 1
+          },
+          {
+            "text": "fir",
+            "count": 1
+          },
+          {
+            "text": "tree",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "B",
+        "pos": [
+          "PRON",
+          "AUX",
+          "VERB",
+          "ADP",
+          "DET",
+          "ADJ",
+          "NOUN",
+          "NOUN"
+        ],
+        "word": "fir",
+        "focus": "fir",
+        "definition": "nonresinous wood of a fir tree",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Like a great pale apple of silver and pearl,",
+        "beats": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Like",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "great",
+            "count": 1
+          },
+          {
+            "text": "pale",
+            "count": 1
+          },
+          {
+            "text": "apple",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "silver",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "pearl",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "C",
+        "pos": [
+          "ADP",
+          "DET",
+          "ADJ",
+          "ADJ",
+          "NOUN",
+          "ADP",
+          "NOUN",
+          "CCONJ",
+          "NOUN"
+        ],
+        "word": "apple",
+        "focus": "apple",
+        "definition": "fruit with red or yellow or green skin and sweet to tart crisp whitish flesh",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Like a great pale apple is she.",
+        "beats": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Like",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "great",
+            "count": 1
+          },
+          {
+            "text": "pale",
+            "count": 1
+          },
+          {
+            "text": "apple",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "is",
+            "count": 1
+          },
+          {
+            "text": "she",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "B",
+        "pos": [
+          "ADP",
+          "DET",
+          "ADJ",
+          "NOUN",
+          "NOUN",
+          "AUX",
+          "PRON"
+        ],
+        "word": "apple",
+        "focus": "apple",
+        "definition": "fruit with red or yellow or green skin and sweet to tart crisp whitish flesh",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "I will leap and will catch her with quick cold hands",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "leap",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "catch",
+            "count": 1
+          },
+          {
+            "text": "her",
+            "count": 1
+          },
+          {
+            "text": "with",
+            "count": 1
+          },
+          {
+            "text": "quick",
+            "count": 1
+          },
+          {
+            "text": "cold",
+            "count": 1
+          },
+          {
+            "text": "hands",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "pos": [
+          "PRON",
+          "AUX",
+          "VERB",
+          "CCONJ",
+          "AUX",
+          "VERB",
+          "DET",
+          "ADP",
+          "ADJ",
+          "NOUN",
+          "NOUN"
+        ],
+        "word": "hands",
+        "focus": "hands",
+        "definition": "guardianship over",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And carry her home in my sack.",
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "carry",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "her",
+            "count": 1
+          },
+          {
+            "text": "home",
+            "count": 1
+          },
+          {
+            "text": "in",
+            "count": 1
+          },
+          {
+            "text": "my",
+            "count": 1
+          },
+          {
+            "text": "sack",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "D",
+        "pos": [
+          "CCONJ",
+          "VERB",
+          "DET",
+          "NOUN",
+          "ADP",
+          "DET",
+          "NOUN"
+        ],
+        "word": "home",
+        "focus": "home",
+        "definition": "where you live at a particular time",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "I will set her down safe on the oaken bench",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          null,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "set",
+            "count": 1
+          },
+          {
+            "text": "her",
+            "count": 1
+          },
+          {
+            "text": "down",
+            "count": 1
+          },
+          {
+            "text": "safe",
+            "count": 1
+          },
+          {
+            "text": "on",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "oaken",
+            "count": 1
+          },
+          {
+            "text": "bench",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "word": "oaken",
+        "focus": "oaken",
+        "definition": "Made of oak wood.",
+        "other_callout": null,
+        "pos": [
+          "PRON",
+          "AUX",
+          "VERB",
+          "DET",
+          "ADJ",
+          "NOUN",
+          "ADP",
+          "DET",
+          "ADJ",
+          "NOUN"
+        ]
+      },
+      {
+        "text": "That stands at the chimney-back.",
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "That",
+            "count": 1
+          },
+          {
+            "text": "stands",
+            "count": 1
+          },
+          {
+            "text": "at",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "chimney",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                3
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "text": "back",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "D",
+        "pos": [
+          "DET",
+          "VERB",
+          "ADP",
+          "DET",
+          "NOUN",
+          "ADV"
+        ],
+        "word": "chimney",
+        "focus": "chimney",
+        "definition": "a glass flue surrounding the wick of an oil lamp",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And then I will sit by the fire all night,",
+        "beats": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "then",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "sit",
+            "count": 1
+          },
+          {
+            "text": "by",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "fire",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "text": "all",
+            "count": 1
+          },
+          {
+            "text": "night",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "E",
+        "pos": [
+          "CCONJ",
+          "ADV",
+          "PRON",
+          "AUX",
+          "VERB",
+          "ADP",
+          "DET",
+          "NOUN",
+          "DET",
+          "NOUN"
+        ],
+        "word": "fire",
+        "focus": "fire",
+        "definition": "the event of something burning (often destructive)",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And sit by the fire all day.",
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "sit",
+            "count": 1
+          },
+          {
+            "text": "by",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "fire",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "text": "all",
+            "count": 1
+          },
+          {
+            "text": "day",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "F",
+        "pos": [
+          "CCONJ",
+          "NOUN",
+          "ADP",
+          "DET",
+          "NOUN",
+          "DET",
+          "NOUN"
+        ],
+        "word": "fire",
+        "focus": "fire",
+        "definition": "the event of something burning (often destructive)",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "I will gnaw at the Moon to my heart's delight",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "gnaw",
+            "count": 1
+          },
+          {
+            "text": "at",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          },
+          {
+            "text": "to",
+            "count": 1
+          },
+          {
+            "text": "my",
+            "count": 1
+          },
+          {
+            "text": "heart's",
+            "count": 1
+          },
+          {
+            "text": "delight",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                6
+              ]
+            ]
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "E",
+        "word": "gnaw",
+        "focus": "gnaw",
+        "definition": "To bite or wear away little by little.",
+        "other_callout": null,
+        "pos": [
+          "PRON",
+          "AUX",
+          "VERB",
+          "ADP",
+          "DET",
+          "PROPN",
+          "ADP",
+          "DET",
+          "NOUN",
+          "NOUN"
+        ]
+      },
+      {
+        "text": "Till I gnaw her slowly away.",
+        "beats": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Till",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "gnaw",
+            "count": 1
+          },
+          {
+            "text": "her",
+            "count": 1
+          },
+          {
+            "text": "slowly",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                4
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "away",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "F",
+        "pos": [
+          "PROPN",
+          "PRON",
+          "VERB",
+          "DET",
+          "ADV",
+          "ADV"
+        ],
+        "word": "gnaw",
+        "focus": "gnaw",
+        "definition": "bite or chew on with the teeth",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And while I grow mad with the Moon's cold taste",
+        "beats": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "while",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "grow",
+            "count": 1
+          },
+          {
+            "text": "mad",
+            "count": 1
+          },
+          {
+            "text": "with",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon's",
+            "count": 1
+          },
+          {
+            "text": "cold",
+            "count": 1
+          },
+          {
+            "text": "taste",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "G",
+        "pos": [
+          "CCONJ",
+          "SCONJ",
+          "PRON",
+          "VERB",
+          "ADJ",
+          "ADP",
+          "DET",
+          "PROPN",
+          "ADJ",
+          "NOUN"
+        ],
+        "word": "taste",
+        "focus": "taste",
+        "definition": "a strong liking",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "The World will beat at my door,",
+        "beats": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "The",
+            "count": 1
+          },
+          {
+            "text": "World",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "beat",
+            "count": 1
+          },
+          {
+            "text": "at",
+            "count": 1
+          },
+          {
+            "text": "my",
+            "count": 1
+          },
+          {
+            "text": "door",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "H",
+        "pos": [
+          "DET",
+          "PROPN",
+          "AUX",
+          "VERB",
+          "ADP",
+          "DET",
+          "NOUN"
+        ],
+        "word": "door",
+        "focus": "door",
+        "definition": "the entrance  through which you enter or leave a room or building",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Crying \"Come out!\" and crying \"Make haste,",
+        "beats": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Crying",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "text": "Come",
+            "count": 1
+          },
+          {
+            "text": "out",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "crying",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          },
+          {
+            "text": "Make",
+            "count": 1
+          },
+          {
+            "text": "haste",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "G",
+        "pos": [
+          "VERB",
+          "PROPN",
+          "PART",
+          "CCONJ",
+          "VERB",
+          "PROPN",
+          "NOUN"
+        ],
+        "word": "haste",
+        "focus": "haste",
+        "definition": "overly eager speed (and possible carelessness)",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And give us the Moon once more!\"",
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "give",
+            "count": 1
+          },
+          {
+            "text": "us",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          },
+          {
+            "text": "once",
+            "count": 1
+          },
+          {
+            "text": "more",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "H",
+        "pos": [
+          "CCONJ",
+          "VERB",
+          "PRON",
+          "DET",
+          "PROPN",
+          "ADV",
+          "ADJ"
+        ],
+        "word": "give",
+        "focus": "give",
+        "definition": "cause to have, in the abstract sense or physical sense",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "But I shall not answer them ever at all.",
+        "beats": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "But",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "shall",
+            "count": 1
+          },
+          {
+            "text": "not",
+            "count": 1
+          },
+          {
+            "text": "answer",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "them",
+            "count": 1
+          },
+          {
+            "text": "ever",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "text": "at",
+            "count": 1
+          },
+          {
+            "text": "all",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "pos": [
+          "CCONJ",
+          "PRON",
+          "AUX",
+          "ADV",
+          "VERB",
+          "PRON",
+          "ADV",
+          "ADP",
+          "DET"
+        ],
+        "word": "answer",
+        "focus": "answer",
+        "definition": "react verbally",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "I shall laugh, as I count and hide",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "shall",
+            "count": 1
+          },
+          {
+            "text": "laugh",
+            "count": 1
+          },
+          {
+            "text": "as",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "count",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "hide",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "I",
+        "pos": [
+          "PRON",
+          "AUX",
+          "ADV",
+          "ADP",
+          "PRON",
+          "VERB",
+          "CCONJ",
+          "VERB"
+        ],
+        "word": "count",
+        "focus": "count",
+        "definition": "determine the number or amount of",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "The great black beautiful Seeds of the Moon",
+        "beats": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "The",
+            "count": 1
+          },
+          {
+            "text": "great",
+            "count": 1
+          },
+          {
+            "text": "black",
+            "count": 1
+          },
+          {
+            "text": "beautiful",
+            "count": 3,
+            "nuclei": [
+              [
+                1,
+                4
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          },
+          {
+            "text": "Seeds",
+            "count": 1
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "A",
+        "pos": [
+          "DET",
+          "ADJ",
+          "ADJ",
+          "ADJ",
+          "NOUN",
+          "ADP",
+          "DET",
+          "PROPN"
+        ],
+        "word": "Seeds",
+        "focus": "Seeds",
+        "definition": "a small hard fruit",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "In a flower-pot deep and wide.",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "In",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "flower",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "pot",
+            "count": 1
+          },
+          {
+            "text": "deep",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "wide",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "I",
+        "pos": [
+          "ADP",
+          "DET",
+          "ADJ",
+          "NOUN",
+          "ADJ",
+          "CCONJ",
+          "ADJ"
+        ],
+        "word": "pot",
+        "focus": "pot",
+        "definition": "metal or earthenware cooking vessel that is usually round and deep",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "alternate_definition": "a plumbing fixture for defecation and urination",
+        "other_callout": null
+      },
+      {
+        "text": "Then I shall lie down and go fast asleep,",
+        "beats": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Then",
+            "count": 1
+          },
+          {
+            "text": "I",
+            "count": 1
+          },
+          {
+            "text": "shall",
+            "count": 1
+          },
+          {
+            "text": "lie",
+            "count": 1
+          },
+          {
+            "text": "down",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "go",
+            "count": 1
+          },
+          {
+            "text": "fast",
+            "count": 1
+          },
+          {
+            "text": "asleep",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "J",
+        "pos": [
+          "ADV",
+          "PRON",
+          "AUX",
+          "VERB",
+          "PART",
+          "CCONJ",
+          "VERB",
+          "ADV",
+          "ADV"
+        ],
+        "word": "lie",
+        "focus": "lie",
+        "definition": "be located or situated somewhere; occupy a certain position",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Drunken with flame and aswoon.",
+        "beats": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          null
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Drunken",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                3
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "with",
+            "count": 1
+          },
+          {
+            "text": "flame",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "aswoon",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "word": "aswoon",
+        "focus": "aswoon",
+        "definition": "In a swoon or a faint.",
+        "other_callout": null,
+        "pos": [
+          "PROPN",
+          "ADP",
+          "NOUN",
+          "CCONJ",
+          "NOUN"
+        ]
+      },
+      {
+        "text": "But the seeds will sprout and the seeds will leap,",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "But",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "seeds",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "sprout",
+            "count": 1
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "seeds",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "leap",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "J",
+        "pos": [
+          "CCONJ",
+          "DET",
+          "NOUN",
+          "AUX",
+          "VERB",
+          "CCONJ",
+          "DET",
+          "NOUN",
+          "AUX",
+          "VERB"
+        ],
+        "word": "sprout",
+        "focus": "sprout",
+        "definition": "produce buds, branches, or germinate",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "The subtle swift seeds of the Moon.",
+        "beats": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "The",
+            "count": 1
+          },
+          {
+            "text": "subtle",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "swift",
+            "count": 1
+          },
+          {
+            "text": "seeds",
+            "count": 1
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "A",
+        "pos": [
+          "DET",
+          "ADJ",
+          "NOUN",
+          "NOUN",
+          "ADP",
+          "DET",
+          "PROPN"
+        ],
+        "word": "seeds",
+        "focus": "seeds",
+        "definition": "a small hard fruit",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And some day, all of the World that cries",
+        "beats": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "some",
+            "count": 1
+          },
+          {
+            "text": "day",
+            "count": 1
+          },
+          {
+            "text": "all",
+            "count": 1
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "World",
+            "count": 1
+          },
+          {
+            "text": "that",
+            "count": 1
+          },
+          {
+            "text": "cries",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "pos": [
+          "CCONJ",
+          "DET",
+          "NOUN",
+          "DET",
+          "ADP",
+          "DET",
+          "PROPN",
+          "DET",
+          "NOUN"
+        ],
+        "word": "day",
+        "focus": "day",
+        "definition": "time for Earth to make a complete rotation on its axis",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "And beats at my door shall see",
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "beats",
+            "count": 1
+          },
+          {
+            "text": "at",
+            "count": 1
+          },
+          {
+            "text": "my",
+            "count": 1
+          },
+          {
+            "text": "door",
+            "count": 1
+          },
+          {
+            "text": "shall",
+            "count": 1
+          },
+          {
+            "text": "see",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "B",
+        "pos": [
+          "CCONJ",
+          "NOUN",
+          "ADP",
+          "DET",
+          "NOUN",
+          "AUX",
+          "VERB"
+        ],
+        "word": "beats",
+        "focus": "beats",
+        "definition": "a United States youth subculture of the 1950s",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "A thousand moon-leaves spring from my thatch",
+        "beats": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "A",
+            "count": 1
+          },
+          {
+            "text": "thousand",
+            "count": 2,
+            "nuclei": [
+              [
+                2,
+                4
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "moon",
+            "count": 1
+          },
+          {
+            "text": "leaves",
+            "count": 1
+          },
+          {
+            "text": "spring",
+            "count": 1
+          },
+          {
+            "text": "from",
+            "count": 1
+          },
+          {
+            "text": "my",
+            "count": 1
+          },
+          {
+            "text": "thatch",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "word": "thatch",
+        "focus": "thatch",
+        "definition": "A roof covering made from straw, reeds, or similar plant material.",
+        "other_callout": null,
+        "pos": [
+          "DET",
+          "NUM",
+          "NOUN",
+          "VERB",
+          "NOUN",
+          "ADP",
+          "DET",
+          "NOUN"
+        ]
+      },
+      {
+        "text": "On a wonderful white Moon-tree!",
+        "beats": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "On",
+            "count": 1
+          },
+          {
+            "text": "a",
+            "count": 1
+          },
+          {
+            "text": "wonderful",
+            "count": 3,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          },
+          {
+            "text": "white",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          },
+          {
+            "text": "tree",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "B",
+        "pos": [
+          "ADP",
+          "DET",
+          "ADJ",
+          "ADJ",
+          "PROPN",
+          "NOUN"
+        ],
+        "word": "tree",
+        "focus": "tree",
+        "definition": "a figure that branches from a single root",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Then each shall have Moons to his heart's desire:",
+        "beats": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Then",
+            "count": 1
+          },
+          {
+            "text": "each",
+            "count": 1
+          },
+          {
+            "text": "shall",
+            "count": 1
+          },
+          {
+            "text": "have",
+            "count": 1
+          },
+          {
+            "text": "Moons",
+            "count": 1
+          },
+          {
+            "text": "to",
+            "count": 1
+          },
+          {
+            "text": "his",
+            "count": 1
+          },
+          {
+            "text": "heart's",
+            "count": 1
+          },
+          {
+            "text": "desire",
+            "count": 3,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "K",
+        "pos": [
+          "ADV",
+          "DET",
+          "AUX",
+          "VERB",
+          "NOUN",
+          "ADP",
+          "DET",
+          "NOUN",
+          "NOUN"
+        ],
+        "word": "Moons",
+        "focus": "Moons",
+        "definition": "the natural satellite of the Earth",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Apples of silver and pearl;",
+        "beats": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Apples",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "silver",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "pearl",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "C",
+        "pos": [
+          "NOUN",
+          "ADP",
+          "NOUN",
+          "CCONJ",
+          "NOUN"
+        ],
+        "word": "Apples",
+        "focus": "Apples",
+        "definition": "fruit with red or yellow or green skin and sweet to tart crisp whitish flesh",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Apples of orange and copper fire",
+        "beats": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Apples",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "of",
+            "count": 1
+          },
+          {
+            "text": "orange",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          },
+          {
+            "text": "and",
+            "count": 1
+          },
+          {
+            "text": "copper",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "fire",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "K",
+        "pos": [
+          "PROPN",
+          "ADP",
+          "NOUN",
+          "CCONJ",
+          "NOUN",
+          "NOUN"
+        ],
+        "word": "orange",
+        "focus": "orange",
+        "definition": "any citrus tree bearing oranges",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Setting his five wits aswirl!",
+        "beats": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          null
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Setting",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "his",
+            "count": 1
+          },
+          {
+            "text": "five",
+            "count": 1
+          },
+          {
+            "text": "wits",
+            "count": 1
+          },
+          {
+            "text": "aswirl",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "word": "wits",
+        "focus": "wits",
+        "definition": "Mental faculties or powers of thought.",
+        "other_callout": null,
+        "pos": [
+          "VERB",
+          "DET",
+          "NUM",
+          "NOUN",
+          "NOUN"
+        ]
+      },
+      {
+        "text": "And then they will thank me, who mock me now,",
+        "beats": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "And",
+            "count": 1
+          },
+          {
+            "text": "then",
+            "count": 1
+          },
+          {
+            "text": "they",
+            "count": 1
+          },
+          {
+            "text": "will",
+            "count": 1
+          },
+          {
+            "text": "thank",
+            "count": 1
+          },
+          {
+            "text": "me",
+            "count": 1
+          },
+          {
+            "text": "who",
+            "count": 1
+          },
+          {
+            "text": "mock",
+            "count": 1
+          },
+          {
+            "text": "me",
+            "count": 1
+          },
+          {
+            "text": "now",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "pos": [
+          "CCONJ",
+          "ADV",
+          "PRON",
+          "AUX",
+          "VERB",
+          "PRON",
+          "PRON",
+          "VERB",
+          "PRON",
+          "ADV"
+        ],
+        "word": "thank",
+        "focus": "thank",
+        "definition": "express gratitude or show appreciation to",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "\"Wanting the Moon is he,\" —",
+        "beats": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Wanting",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          },
+          {
+            "text": "is",
+            "count": 1
+          },
+          {
+            "text": "he",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "B",
+        "pos": [
+          "VERB",
+          "DET",
+          "PROPN",
+          "AUX",
+          "PRON"
+        ],
+        "word": "Line length",
+        "reading_note": "This line has 5 written words."
+      },
+      {
+        "text": "Oh, I'm off to the mountain after the Moon,",
+        "beats": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Oh",
+            "count": 1
+          },
+          {
+            "text": "I'm",
+            "count": 1
+          },
+          {
+            "text": "off",
+            "count": 1
+          },
+          {
+            "text": "to",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "mountain",
+            "count": 2,
+            "nuclei": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          },
+          {
+            "text": "after",
+            "count": 2,
+            "nuclei": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "Moon",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "A",
+        "pos": [
+          "PROPN",
+          "PROPN",
+          "ADP",
+          "ADP",
+          "DET",
+          "NOUN",
+          "ADP",
+          "DET",
+          "PROPN"
+        ],
+        "word": "mountain",
+        "focus": "mountain",
+        "definition": "a land mass that projects well above its surroundings; higher than a hill",
+        "definition_source": "Princeton WordNet",
+        "definition_url": "https://wordnet.princeton.edu/",
+        "other_callout": null
+      },
+      {
+        "text": "Ere she falls from the dead fir-tree!",
+        "beats": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sounds": [],
+        "word_groups": [
+          {
+            "text": "Ere",
+            "count": 1
+          },
+          {
+            "text": "she",
+            "count": 1
+          },
+          {
+            "text": "falls",
+            "count": 1
+          },
+          {
+            "text": "from",
+            "count": 1
+          },
+          {
+            "text": "the",
+            "count": 1
+          },
+          {
+            "text": "dead",
+            "count": 1
+          },
+          {
+            "text": "fir",
+            "count": 1
+          },
+          {
+            "text": "tree",
+            "count": 1
+          }
+        ],
+        "rhythm_label": "Estimated syllable stress",
+        "rhyme": "B",
+        "word": "Ere",
+        "focus": "Ere",
+        "definition": "Before.",
+        "other_callout": null,
+        "pos": [
+          "PROPN",
+          "PRON",
+          "VERB",
+          "ADP",
+          "DET",
+          "ADJ",
+          "NOUN",
+          "NOUN"
+        ]
+      }
+    ],
+    "year": 1913,
+    "edition": "Myself and I · 1913",
+    "text_edition": "Myself and I (Macmillan, 1913), pp. 121–122",
+    "text_source_url": "https://archive.org/details/myselfi00davi",
+    "rights": "Public-domain text."
+  }
+]
