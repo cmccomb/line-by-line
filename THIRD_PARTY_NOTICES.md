@@ -18,7 +18,7 @@ The historical editions are credited in the poem records. Public-domain status i
 - **SuttaCentral.** The seasonal collection includes Bhikkhu Sujato’s English translations of passages from the Sutta Nipāta and Dhammapada. SuttaCentral dedicates these translations to the public domain under CC0 1.0. The included readings add annotations and retain links to the individual translations. [SuttaCentral license](https://github.com/suttacentral/bilara-data/blob/published/LICENSE.md) / [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - **Wikimedia.** Context notes credit the linked article and its contributors. English Wikipedia text imported by the generator is shortened to an opening extract. Wikimedia contributions reused here under CC BY-SA 4.0 retain that license when adapted. Wikisource and Commons links in the poem records identify historical texts and editions. [Wikimedia reuse terms](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use#7._Licensing_of_Content) / [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-The README screenshot uses Shakespeare’s *Sonnet 18* from the reviewed collection. The native playback clip uses Frost’s *Dust of Snow* and Bashō’s *An ancient pond!* from the example collection, including Aston’s credited translation. Both visuals were rendered by Line by Line.
+The animated README preview and its still frame use Robert Louis Stevenson’s *Happy Thought* from PoetryDB. The Mac guide shows Shakespeare’s *Sonnet 18* from the reviewed collection. The native playback clip uses Frost’s *Dust of Snow* and Bashō’s *An ancient pond!* from the example collection, including Aston’s credited translation. Line by Line rendered these previews.
 
 ## Optional English corpus
 

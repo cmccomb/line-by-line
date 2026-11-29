@@ -8,8 +8,12 @@ import json
 from pathlib import Path
 import plistlib
 import subprocess
+import sys
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
+
+if sys.version_info < (3, 11):
+    raise SystemExit('Building the Mac screen saver requires Python 3.11 or later.')
 
 from annotate import Lexicon, remove_line_length_note
 from generate import poem_catalog, release_notices
@@ -19,9 +23,12 @@ HERE = Path(__file__).resolve().parent
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('archive', type=Path)
+    parser.add_argument('archive', type=Path, nargs='?', help='Optional path to keep the built release archive.')
+    parser.add_argument('--install-to', type=Path, help='Install in this screen saver directory, preserving any existing library.')
     parser.add_argument('--corpus', type=Path, help='Include an annotated public-domain catalog.')
     args = parser.parse_args()
+    if args.archive is None and args.install_to is None:
+        parser.error('Provide an archive path or --install-to.')
     collections = [HERE / name for name in ('reviewed-poems.json', 'keats-poems.json', 'additional-poems.json', 'seasonal-poems.json')]
     if args.corpus:
         collections.append(args.corpus)
@@ -57,8 +64,9 @@ def main():
             binaries.append(binary)
         binary = temp / 'LineByLine'
         subprocess.run(['lipo', '-create', *binaries, '-output', binary], check=True)
-        args.archive.parent.mkdir(parents=True, exist_ok=True)
-        with ZipFile(args.archive, 'w', compression=ZIP_DEFLATED) as archive:
+        archive_path = args.archive or temp / 'library.zip'
+        archive_path.parent.mkdir(parents=True, exist_ok=True)
+        with ZipFile(archive_path, 'w', compression=ZIP_DEFLATED) as archive:
             archive.write(binary, 'LineByLine')
             archive.write(HERE / 'Info.plist', 'Info.plist')
             archive.write(HERE / 'install-managed.py', 'install-managed.py')
@@ -73,9 +81,14 @@ def main():
                     'https://creativecommons.org/licenses/by-sa/4.0/\n'
                     'Line by Line selected and deduplicated records and added offline annotations.\n')
 
-    with args.archive.open('rb') as handle:
-        checksum = hashlib.file_digest(handle, 'sha256').hexdigest()
-    print(f'{info["CFBundleShortVersionString"]}, {len(poems)} poems, {sum(lengths)} lines, SHA-256 {checksum}')
+        with archive_path.open('rb') as handle:
+            checksum = hashlib.file_digest(handle, 'sha256').hexdigest()
+        version = info['CFBundleShortVersionString']
+        print(f'{version}, {len(poems)} poems, {sum(lengths)} lines, SHA-256 {checksum}', flush=True)
+        if args.install_to is not None:
+            subprocess.run([sys.executable, HERE / 'install-managed.py', archive_path, version,
+                            info['CFBundleVersion'], checksum, '--library', args.install_to, '--keep-library'],
+                           check=True)
 
 
 if __name__ == '__main__':

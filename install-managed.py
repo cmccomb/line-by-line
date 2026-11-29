@@ -95,10 +95,11 @@ def bundle_state(path):
             (contents / 'Resources' / 'frames.json').read_bytes())
 
 
-def install(args, library):
+def install(args, library, *, keep_library=False):
     library.mkdir(parents=True, exist_ok=True)
     destination = library / 'Line by Line.saver'
     original = bundle_state(destination)
+    preserve = keep_library and original is not None
     stage = Path(mkdtemp(prefix='.line-by-line-', dir=library))
     proposed = stage / destination.name
     contents = proposed / 'Contents'
@@ -113,7 +114,9 @@ def install(args, library):
             if int(old_info['CFBundleVersion']) > args.build:
                 raise ValueError('A newer Line by Line release is already installed')
             old_manifest = json.loads(original[3])
-            if old_manifest.get('annotationFormat') != 1:
+            if old_manifest.get('assetFormatVersion', 1) != 1:
+                raise ValueError('The installed library uses an unsupported asset format')
+            if not preserve and old_manifest.get('annotationFormat') != 1:
                 raise ValueError('Installed library has no reusable scene data')
             subprocess.run(['/bin/cp', '-cR', destination, stage], check=True)
         else:
@@ -138,14 +141,19 @@ def install(args, library):
             binary.chmod(0o755)
             # Older managed archives predate the combined license notice.
             if 'Notices.txt' in archive.namelist():
-                (resources / 'Notices.txt').write_bytes(archive.read('Notices.txt'))
-            credits = resources / 'Corpus Credits.txt'
-            if 'Corpus Credits.txt' in archive.namelist():
-                credits.write_bytes(archive.read('Corpus Credits.txt'))
-            else:
-                credits.unlink(missing_ok=True)
-        use_catalog(resources, old_manifest, release, poems, args.sha256)
-        write_json(resources / 'Managed Release.json', dict(version=args.version, sha256=args.sha256))
+                notices = resources / 'Notices.txt'
+                new_notices = archive.read('Notices.txt')
+                if preserve and notices.exists() and notices.read_bytes() != new_notices:
+                    notices = resources / 'Software Notices.txt'
+                notices.write_bytes(new_notices)
+            if not preserve:
+                credits = resources / 'Corpus Credits.txt'
+                if 'Corpus Credits.txt' in archive.namelist():
+                    credits.write_bytes(archive.read('Corpus Credits.txt'))
+                else:
+                    credits.unlink(missing_ok=True)
+                use_catalog(resources, old_manifest, release, poems, args.sha256)
+                write_json(resources / 'Managed Release.json', dict(version=args.version, sha256=args.sha256))
         subprocess.run(['/usr/bin/xattr', '-cr', proposed], check=True)
         subprocess.run(['/usr/bin/codesign', '-f', '-s', '-', proposed], check=True)
         subprocess.run(['/usr/bin/codesign', '--verify', '--strict', proposed], check=True)
@@ -177,11 +185,13 @@ def main():
     parser.add_argument('version')
     parser.add_argument('build', type=int)
     parser.add_argument('sha256')
+    parser.add_argument('--library', type=Path, default=Path.home() / 'Library' / 'Screen Savers')
+    parser.add_argument('--keep-library', action='store_true', help='Keep installed poems and rendering assets during upgrades.')
     args = parser.parse_args()
     with args.archive.open('rb') as handle:
         if hashlib.file_digest(handle, 'sha256').hexdigest() != args.sha256:
             raise SystemExit('Release archive failed SHA-256 verification')
-    install(args, Path.home() / 'Library' / 'Screen Savers')
+    install(args, args.library, keep_library=args.keep_library)
 
 
 if __name__ == '__main__':

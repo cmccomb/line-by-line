@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Run the public checkout's offline generator, browser and native playback checks."""
 
+import base64
 import hashlib
 import json
 import os
@@ -182,7 +183,7 @@ class PlaybackChecks(unittest.TestCase):
         args = SimpleNamespace(archive=archive, version=info['CFBundleShortVersionString'],
                                build=int(info['CFBundleVersion']), sha256=digest)
         # The installer's explicit library argument keeps the real Screen Savers folder untouched.
-        library = self.folder / 'library'
+        library = self.folder / 'Test Screen Savers'
         runpy.run_path(installer)['install'](args, library)
         bundle = library / 'Line by Line.saver'
         resources = bundle / 'Contents/Resources'
@@ -196,6 +197,35 @@ class PlaybackChecks(unittest.TestCase):
             for poem, (offset, length) in zip(poems, manifest['sceneOffsets'], strict=True):
                 live.seek(offset)
                 self.assertEqual(json.loads(live.read(length)), poem)
+
+        # Give the installed index a local reading, along with its own artwork and credits.
+        local = dict(poems[-1], id='local-reading', title='Local reading')
+        manifest['poems'][-1].update(id=local['id'], title=local['title'])
+        payload = json.dumps(local, ensure_ascii=False).encode('utf-8')
+        start = manifest['sceneOffsets'][-1][0]
+        with (resources / 'Live Poems.jsonl').open('r+b') as live:
+            live.seek(start)
+            live.write(payload + b'\n')
+            live.truncate()
+        manifest['sceneOffsets'][-1] = [start, len(payload)]
+        # Reuse the first reading as a cached poem and keep the remainder indexed.
+        cached = len(poems[0]['lines'])
+        manifest['cachedLineCount'] = cached
+        manifest['sceneOffsets'] = manifest['sceneOffsets'][1:]
+        manifest['definitionVariants'][:cached] = [0] * cached
+        (resources / 'frames.json').write_text(json.dumps(manifest))
+        (resources / 'Poems.json').write_text(json.dumps([poems[0]]))
+        frames = resources / 'Frames'
+        frames.mkdir(exist_ok=True)
+        pixel = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAAAAAA6fptVAAAACklEQVR4nGNgAAAAAgABSK+kcQAAAABJRU5ErkJggg==')
+        for index in range(cached):
+            (frames / f'frame-{index:02d}.png').write_bytes(pixel)
+        (resources / 'Corpus Credits.txt').write_text('Local edition credits.')
+        previous = {file.relative_to(resources): file.read_bytes() for file in resources.rglob('*') if file.is_file()}
+        subprocess.run(['make', 'install', f'PYTHON={sys.executable}', f'SAVER_DIR={library}'], cwd=ROOT, check=True)
+        for name, contents in previous.items():
+            self.assertEqual((resources / name).read_bytes(), contents, name)
+        subprocess.run(['codesign', '--verify', '--strict', bundle], check=True)
 
 
 if __name__ == '__main__':

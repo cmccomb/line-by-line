@@ -2,6 +2,17 @@
 
 Start with the two examples in **example-poems.json** or the larger **reviewed-poems.json**. Each poem carries its verse lines, stanza breaks, author, source edition, and annotations. Use `--seconds` to set the baseline reading duration between 2 and 60 seconds. Use `--output` to keep different builds in separate folders.
 
+## Read your own poem
+
+Save your poem as **work/poem.txt** with one verse line per line and a blank line between stanzas. From the repository directory, generate a standalone reading with Python 3.10 or later.
+
+```sh
+python3 generate.py --preview-only --text work/poem.txt \
+  --title "My poem" --author "Poet name" --output my-reading
+```
+
+Open **my-reading/Line by Line.html** in a browser. To edit the annotations, change **my-reading/poems.json** and rebuild with `--collection my-reading/poems.json`. To explore the 35-poem reviewed collection, run `python3 generate.py --preview-only --collection reviewed-poems.json --output library-preview`.
+
 ## Import a poem
 
 The generator can fetch an exact title and author from PoetryDB and an optional short context extract from Wikipedia. These flags make requests to the named services. Local text and saved collections build offline.
