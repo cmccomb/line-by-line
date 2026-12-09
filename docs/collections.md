@@ -48,7 +48,7 @@ version, build number, and SHA-256 printed or recorded for that build. The
 version and build number are in **Info.plist**. Set `ARCHIVE_SHA256` to the checksum printed by the builder.
 
 ```sh
-python3 install-managed.py library.zip 0.1.0 3331 "$ARCHIVE_SHA256"
+python3 install-managed.py library.zip 0.1.1 3332 "$ARCHIVE_SHA256"
 ```
 
 The installer preserves cached poems and artwork from an existing compatible
@@ -96,7 +96,7 @@ to build the extended catalog offline:
 
 ```sh
 python3 expand-poetree.py en.zip poetree-5000.json.gz
-python3 managed-release.py Line-by-Line-0.1.0.zip --corpus poetree-5000.json.gz
+python3 managed-release.py Line-by-Line-0.1.1.zip --corpus poetree-5000.json.gz
 ```
 
 The importer selects short, titled poems from Gutenberg editions published

@@ -69,6 +69,7 @@ def main():
         with ZipFile(archive_path, 'w', compression=ZIP_DEFLATED) as archive:
             archive.write(binary, 'LineByLine')
             archive.write(HERE / 'Info.plist', 'Info.plist')
+            archive.write(HERE / 'assets' / 'thumbnail.png', 'thumbnail.png')
             archive.write(HERE / 'install-managed.py', 'install-managed.py')
             archive.writestr('Notices.txt', release_notices())
             archive.writestr('catalog.json', json.dumps(manifest, ensure_ascii=False, separators=(',', ':')))

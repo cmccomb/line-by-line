@@ -9,8 +9,8 @@
     <key>CFBundleName</key><string>Line by Line</string>
     <key>CFBundleDisplayName</key><string>Line by Line</string>
     <key>CFBundlePackageType</key><string>BNDL</string>
-    <key>CFBundleShortVersionString</key><string>0.1.0</string>
-    <key>CFBundleVersion</key><string>3331</string>
+    <key>CFBundleShortVersionString</key><string>0.1.1</string>
+    <key>CFBundleVersion</key><string>3332</string>
     <key>LineByLineAssetHotReloadFormat</key><integer>1</integer>
     <key>LSMinimumSystemVersion</key><string>13.0</string>
     <key>NSPrincipalClass</key><string>LineByLineScreenSaverView</string>

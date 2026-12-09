@@ -15,7 +15,7 @@ from tempfile import mkdtemp
 from zipfile import ZipFile
 
 BUNDLE_ID = 'com.linebyline.poetry.saver'
-ENTRIES = ('LineByLine', 'Info.plist', 'catalog.json', 'Poems.json')
+ENTRIES = ('LineByLine', 'Info.plist', 'thumbnail.png', 'catalog.json', 'Poems.json')
 
 
 def write_json(path, data):
@@ -136,6 +136,7 @@ def install(args, library, *, keep_library=False):
             if not poems or len(poems) != len(release['poems']) or [len(p['lines']) for p in poems] != release['poemLengths']:
                 raise ValueError('Release catalog and verses disagree')
             (contents / 'Info.plist').write_bytes(archive.read('Info.plist'))
+            (resources / 'thumbnail.png').write_bytes(archive.read('thumbnail.png'))
             binary = contents / 'MacOS' / 'LineByLine'
             binary.write_bytes(archive.read('LineByLine'))
             binary.chmod(0o755)
