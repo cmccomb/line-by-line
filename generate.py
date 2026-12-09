@@ -403,6 +403,7 @@ def make_saver(poems, seconds, output, chrome):
         binary = contents / 'MacOS' / 'LineByLine'
         binary.parent.mkdir()
         shutil.copyfile(HERE / 'Info.plist', contents / 'Info.plist')
+        shutil.copyfile(HERE / 'assets' / 'thumbnail.png', frames.parent / 'thumbnail.png')
         duration, transition_frames, dwells, variants, poem_transition = capture_collection(chrome, presentation, frames, temp, count)
         manifest = {'count': count, 'seconds': seconds, 'dwellSeconds': dwells,
                     'transitionSeconds': duration,

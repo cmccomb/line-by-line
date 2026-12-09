@@ -153,6 +153,7 @@ class PlaybackChecks(unittest.TestCase):
             self.assertEqual(manifest['poemLengths'], [1])
             self.assertEqual(manifest['poems'][0]['title'], 'Window')
             self.assertTrue(package.read(resources + 'Frames/frame-00.png').startswith(b'\x89PNG\r\n\x1a\n'))
+            self.assertEqual(package.read(resources + 'thumbnail.png'), (ROOT / 'assets/thumbnail.png').read_bytes())
             self.assertEqual(package.read(resources + 'Poems.json'), package.read('Poems and Sources.json'))
             self.assert_notices(package.read(resources + 'Notices.txt').decode('utf-8'))
         extract = self.folder / 'extracted'
@@ -168,8 +169,10 @@ class PlaybackChecks(unittest.TestCase):
         with zipfile.ZipFile(archive) as package:
             self.assert_portable_archive(package)
             self.assertEqual(set(package.namelist()), {
-                'LineByLine', 'Info.plist', 'install-managed.py', 'catalog.json', 'Poems.json', 'Notices.txt',
+                'LineByLine', 'Info.plist', 'thumbnail.png', 'install-managed.py', 'catalog.json', 'Poems.json',
+                'Notices.txt',
             })
+            self.assertEqual(package.read('thumbnail.png'), (ROOT / 'assets/thumbnail.png').read_bytes())
             info = plistlib.loads(package.read('Info.plist'))
             catalog = json.loads(package.read('catalog.json'))
             poems = json.loads(package.read('Poems.json'))
@@ -190,6 +193,7 @@ class PlaybackChecks(unittest.TestCase):
         subprocess.run(['codesign', '--verify', '--strict', bundle], check=True)
         self.assert_universal_library(bundle / 'Contents/MacOS/LineByLine')
         self.assertEqual((resources / 'Notices.txt').read_text(encoding='utf-8'), notices)
+        self.assertEqual((resources / 'thumbnail.png').read_bytes(), (ROOT / 'assets/thumbnail.png').read_bytes())
         manifest = json.loads((resources / 'frames.json').read_text(encoding='utf-8'))
         self.assertEqual(manifest['poems'], catalog['poems'])
         self.assertEqual(manifest['count'], sum(catalog['poemLengths']))
